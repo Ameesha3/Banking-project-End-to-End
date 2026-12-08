@@ -222,8 +222,8 @@ Banking-project-End-to-End/
 
 ## Detailed Documentation
 
-- [Business Insights Report](docs/business_insights.md)
-- [SQL Analysis Documentation](docs/sql_analysis_documentation.md)
+- [Business Insights Report](https://github.com/Ameesha3/Banking-project-End-to-End/blob/main/business%20insights.md)
+- [SQL Analysis Documentation](https://github.com/Ameesha3/Banking-project-End-to-End/blob/main/sql%20analysis.md)
 
 ## Data Quality and Limitations
 
