@@ -1,34 +1,67 @@
-pandas
-numpy
-matplotlib
-seaborn
-jupyter
+## Requirements & Installation
 
-If you want to specify versions, you can use:
+### Prerequisites
+
+- Python 3.x
+- Jupyter Notebook
+
+### Python Libraries
+
+The following libraries are used in this project:
+
+| Library | Purpose |
+|---|---|
+| `pandas` | Loading, cleaning, and analyzing the banking dataset |
+| `numpy` | Numerical calculations and data operations |
+| `matplotlib` | Data visualization |
+| `seaborn` | Statistical visualizations |
+| `jupyter` | Creating and running the Jupyter Notebook |
+
+### requirements.txt
+
+```text
 pandas>=2.0
 numpy>=1.24
 matplotlib>=3.7
 seaborn>=0.12
 jupyter>=1.0
+```
 
-What  each one is for:
-| Library      | Used for                                  |
-| ------------ | ----------------------------------------- |
-| `pandas`     | Loading and analyzing the banking dataset |
-| `numpy`      | Numerical calculations                    |
-| `matplotlib` | Data visualization                        |
-| `seaborn`    | Statistical visualizations                |
-| `jupyter`    | Running the `.ipynb` notebook             |
+### Installation
 
-For download the project:
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/Ameesha3/Banking-project-End-to-End.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd Banking-project-End-to-End
+```
+
+**3. Install the required dependencies**
+
+```bash
 pip install -r requirements.txt
-OR
-jupyter notebook
+```
 
-For the complete project:
-Python 3.x
-Jupyter Notebook
-Pandas
-NumPy
-Matplotlib
-Seaborn
+**4. Launch Jupyter Notebook**
+
+```bash
+jupyter notebook
+```
+
+**5. Open the banking analysis notebook (`Banking code.ipynb`) and run the cells.**
+
+### Complete Project Tools
+
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- MySQL
+- Power BI
